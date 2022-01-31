@@ -1,7 +1,7 @@
 # User Story
 As a user,
-I WANT to search a movie 
-so THAT I can view its review score, general info, and watch the trailer.
+I WANT to search a movie
+so THAT I can view its review score, general info, and watch its trailer.
 
 # Wireframe
 [Wireframe](https://docs.google.com/presentation/d/1kJ2FMpGWdqs9oHBNyQiRVd6BswyLTqcoNlgntIzGMR4/edit?usp=sharing)
