@@ -23,13 +23,13 @@ https://github.com/youtube/api-samples/blob/master/javascript/search.js
 
 This returns a TON of info but we only need the videoID to embed it. The search parameters are really flexible so I say we bake in 'movie trailer' and then pass the movie name from either the user input or the OMBd title.
 
-# Google APIs JS client
+# Google APIs JS client (gapi)
 
 https://github.com/google/google-api-javascript-client/blob/master/docs/start.md
 
 might have to use this but we don't need the Client Id portion
 
-Option 2: Use `gapi.client.request`
+## Option: Use `gapi.client.request`
 
 A more general way to make requests is to use `gapi.client.request`. Your application does not have to load the Discovery Document as in the first option, but it must still set the API key (and auth for some APIs). While you need to manually fill in REST parameters with this option, it saves one network request and reduces application size.
 
@@ -56,6 +56,9 @@ A more general way to make requests is to use `gapi.client.request`. Your applic
     // 1. Load the JavaScript client library.
     gapi.load('client', start);
     </script>
+
+## gapi reference 
+https://github.com/google/google-api-javascript-client/blob/master/docs/reference.md
 
 # Embedded video
 https://materializecss.com/media-css.html#videos
