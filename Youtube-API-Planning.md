@@ -3,6 +3,8 @@ API key: AIzaSyCbYCTbDgRPONgRI0notwc4GE0IlzZctEs
 
 https://developers.google.com/youtube/v3/docs/search/list
 
+https://github.com/youtube/api-samples/blob/master/javascript/search.js
+
     // Search for a specified string.
     function search() {
       var q = $('#query').val();
