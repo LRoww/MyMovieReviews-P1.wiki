@@ -23,6 +23,10 @@ https://github.com/youtube/api-samples/blob/master/javascript/search.js
 
 This returns a TON of info but we only need the videoID to embed it. The search parameters are really flexible so I say we bake in 'movie trailer' and then pass the movie name from either the user input or the OMBd title.
 
+# Google APIs JS client
+
+might have to use this currently confused about it 
+
 # Embedded video
 https://materializecss.com/media-css.html#videos
 
