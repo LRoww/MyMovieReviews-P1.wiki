@@ -27,7 +27,7 @@ This returns a TON of info but we only need the videoID to embed it. The search 
 
 https://github.com/google/google-api-javascript-client/blob/master/docs/start.md
 
-might have to use this currently confused about it 
+might have to use this but we don't need the Client Id portion
 
 Option 2: Use `gapi.client.request`
 
